@@ -1,6 +1,6 @@
 # Test Design: Owners API
 
-Status: DRAFT v2. Requirements clarification of the open questions was done on 2026-11-11 (Section 9); every scenario now carries a Status (READY / BLOCKED / N/A, Section 10). Awaiting human decisions on the NEEDS_DECISION items. No tests have been implemented.
+Status: DRAFT v2. Requirements clarification of the open questions was done on 2026-11-11 (Section 9); every scenario now carries a Status (READY / BLOCKED / N/A, Section 10). Partially implemented in [`tests/owners-api.spec.ts`](../tests/owners-api.spec.ts): OWN-C-01..09, OWN-G-01, OWN-G-03, OWN-G-04, OWN-G-05, OWN-G-08, OWN-L-01..03, OWN-U-01, OWN-U-04, OWN-D-01, OWN-D-03. Known defects are marked `test.fail()` (Q13). Pet scenarios moved to `pets.md`. The remaining scenarios are backlog or wait on the open NEEDS_DECISION items.
 
 Sources
 

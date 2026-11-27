@@ -1,6 +1,8 @@
 # Test Design: Pets API
 
-Status: DRAFT v1, awaiting human review. No tests have been implemented. Each scenario is marked **READY** (expected behavior is established by the OpenAPI spec or by a recorded precedent) or **NEEDS CLARIFICATION** (spec silent, spec contradicts itself or the service, or a human decision is needed).
+Status: reviewed; partially implemented in [`tests/pets-api.spec.ts`](../tests/pets-api.spec.ts): PET-C-01, PET-C-02, PET-C-04, PET-G-01, PET-L-01, PET-U-01, PET-D-01, PET-O-01, PET-O-03, PET-A-01. The remaining scenarios are backlog. The body below is the design as written before implementation (e.g. Section 3 predates the pets client, which now exists in `clients/pets-api-client.ts`).
+
+Each scenario is marked **READY** (expected behavior is established by the OpenAPI spec or by a recorded precedent) or **NEEDS CLARIFICATION** (spec silent, spec contradicts itself or the service, or a human decision is needed).
 
 Sources and labels
 
@@ -227,4 +229,4 @@ Assumptions (to be confirmed at review)
 
 ## 9. Summary of counts
 
-Total 59 scenarios: 40 READY, 19 NEEDS CLARIFICATION. Not implemented; requesting human review before any test code is written.
+Total 59 scenarios: 40 READY, 19 NEEDS CLARIFICATION. Implementation status: see the header.
